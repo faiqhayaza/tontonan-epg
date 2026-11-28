@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1795887738593,
+  "generatedAt": 1795909885531,
   "adapters": {
     "iptvx": {
       "channels": 343,
@@ -10,7 +10,7 @@
       "channels": 787,
       "files": 24,
       "paths": 27,
-      "withData": 582,
+      "withData": 639,
       "failedPaths": [
         {
           "path": "Roku/all",
@@ -34,10 +34,10 @@
       "withData": 5
     },
     "epgshare": {
-      "channels": 1039,
+      "channels": 1034,
       "files": 57,
       "regions": 57,
-      "withData": 928,
+      "withData": 938,
       "failedLists": [
         {
           "region": "EG1",
@@ -68,23 +68,23 @@
       "catalogGeneratedAt": "2026-11-12T02:03:21.745Z"
     },
     "iptvorg": {
-      "channels": 1413,
-      "withData": 748,
-      "guideKB": 20044
+      "channels": 1374,
+      "withData": 666,
+      "guideKB": 9222
     },
     "epgpw": {
-      "channels": 364,
+      "channels": 381,
       "files": 20,
-      "withData": 358
+      "withData": 363
     },
     "epgbest": {
       "skipped": "EPG_BEST_URL not set (see README)"
     }
   },
-  "channelsWithData": 2957,
-  "lastGoodChannelsWithData": 2957,
+  "channelsWithData": 2947,
+  "lastGoodChannelsWithData": 2947,
   "gate": {
-    "prevChannelsWithData": 3023,
+    "prevChannelsWithData": 2957,
     "pass": true
   },
   "scan": {
@@ -94,16 +94,34 @@
     "perChannel": {}
   },
   "repair": {
-    "clipped": 22,
-    "dropped": 47,
+    "clipped": 112,
+    "dropped": 42,
     "perChannel": {
-      "69c5100c3d2597380f0f6422": 22,
-      "SICAltaDefinicao.pt@SD": 16,
-      "6ter.fr@SD": 12,
-      "Gulli.fr@SD": 11,
-      "CodeFashionTV.bg@SD": 4,
-      "ANT1.gr@SD": 1,
-      "Goldmines.in@SD": 1,
+      "CNNIndonesia.id@SD": 20,
+      "6ter.fr@SD": 15,
+      "CNBCIndonesia.id@SD": 15,
+      "TVSPinballNetwork.us@SD": 14,
+      "Gulli.fr@SD": 12,
+      "TVSHiTops.us@SD": 10,
+      "TVSTavern.us@SD": 5,
+      "FoxSports1.us@HD": 4,
+      "TVSBoxing.us@SD": 4,
+      "TVSCipherNetwork.us@SD": 4,
+      "TVSClassicSports.us@SD": 4,
+      "TVSComedyNetwork.us@SD": 4,
+      "TVSHollywoodHistory.us@SD": 4,
+      "TVSNostalgia.us@SD": 4,
+      "TVSQuizShowNetwork.us@SD": 4,
+      "TVSSelectNetwork.us@SD": 4,
+      "TVSTallyHo.us@SD": 4,
+      "TVSTurbo.us@SD": 4,
+      "TVSWomenSports.us@SD": 4,
+      "TVSDriveInMovie.us@SD": 3,
+      "TVSMainstreet.us@SD": 3,
+      "TVSClassicMovies.us@SD": 2,
+      "TVSNostalgiaMovies.us@SD": 2,
+      "TVSWesternMovie.us@SD": 2,
+      "CodeHealthTV.bg@SD": 1,
       "MTV.de@SD": 1,
       "U.ru@SD": 1
     }
