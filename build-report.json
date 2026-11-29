@@ -1,16 +1,16 @@
 {
-  "generatedAt": 1795938471388,
+  "generatedAt": 1795975425315,
   "adapters": {
     "iptvx": {
       "channels": 343,
-      "withData": 333,
-      "xmlMB": 227.2
+      "withData": 336,
+      "xmlMB": 158.3
     },
     "mjh": {
       "channels": 787,
       "files": 24,
       "paths": 27,
-      "withData": 646,
+      "withData": 612,
       "failedPaths": [
         {
           "path": "Flash/epg",
@@ -34,10 +34,10 @@
       "withData": 5
     },
     "epgshare": {
-      "channels": 1034,
+      "channels": 1036,
       "files": 57,
       "regions": 57,
-      "withData": 941,
+      "withData": 932,
       "failedLists": [
         {
           "region": "EG1",
@@ -68,23 +68,23 @@
       "catalogGeneratedAt": "2026-11-12T02:03:21.745Z"
     },
     "iptvorg": {
-      "channels": 1406,
-      "withData": 714,
-      "guideKB": 17831
+      "channels": 1359,
+      "withData": 715,
+      "guideKB": 9175
     },
     "epgpw": {
-      "channels": 369,
+      "channels": 383,
       "files": 20,
-      "withData": 359
+      "withData": 363
     },
     "epgbest": {
       "skipped": "EPG_BEST_URL not set (see README)"
     }
   },
-  "channelsWithData": 2998,
-  "lastGoodChannelsWithData": 2998,
+  "channelsWithData": 2963,
+  "lastGoodChannelsWithData": 2963,
   "gate": {
-    "prevChannelsWithData": 2947,
+    "prevChannelsWithData": 2998,
     "pass": true
   },
   "scan": {
@@ -94,17 +94,40 @@
     "perChannel": {}
   },
   "repair": {
-    "clipped": 33,
-    "dropped": 53,
+    "clipped": 284,
+    "dropped": 50,
     "perChannel": {
-      "69c5100c3d2597380f0f6422": 22,
-      "6ter.fr@SD": 16,
-      "Gulli.fr@SD": 16,
-      "SICAltaDefinicao.pt@SD": 16,
-      "ToonamiAftermath.us@East": 12,
-      "CodeFashionTV.bg@SD": 2,
-      "619b9f16b8fee4000832d447": 1,
-      "VantageMusic.ee@UK": 1
+      "TVSPinballNetwork.us@SD": 30,
+      "TVSHiTops.us@SD": 26,
+      "Gulli.fr@SD": 23,
+      "TVSNostalgia.us@SD": 23,
+      "TVSTavern.us@SD": 19,
+      "TVSDriveInMovie.us@SD": 18,
+      "TVSCipherNetwork.us@SD": 17,
+      "6ter.fr@SD": 13,
+      "CNNIndonesia.id@SD": 13,
+      "TVSBoxing.us@SD": 11,
+      "TVSClassicSports.us@SD": 11,
+      "TVSComedyNetwork.us@SD": 11,
+      "TVSHollywoodHistory.us@SD": 11,
+      "TVSQuizShowNetwork.us@SD": 11,
+      "TVSSelectNetwork.us@SD": 11,
+      "TVSTallyHo.us@SD": 11,
+      "TVSTurbo.us@SD": 11,
+      "TVSWomenSports.us@SD": 11,
+      "CNBCIndonesia.id@SD": 9,
+      "TVSMainstreet.us@SD": 9,
+      "TVSNostalgiaMovies.us@SD": 9,
+      "TVSClassicMovies.us@SD": 8,
+      "TVSWesternMovie.us@SD": 5,
+      "FoxSports1.us@HD": 4,
+      "CodeHealthTV.bg@SD": 2,
+      "TVRuzinov.sk@SD": 2,
+      "ANT1.gr@SD": 1,
+      "BugTV.by@SD": 1,
+      "FridayInternational.ru@Kazakhstan": 1,
+      "MTV.de@SD": 1,
+      "SolMusica.es@SD": 1
     }
   }
 }
