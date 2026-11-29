@@ -1,26 +1,26 @@
 {
-  "generatedAt": 1795909885531,
+  "generatedAt": 1795938471388,
   "adapters": {
     "iptvx": {
       "channels": 343,
-      "withData": 336,
+      "withData": 333,
       "xmlMB": 227.2
     },
     "mjh": {
       "channels": 787,
       "files": 24,
       "paths": 27,
-      "withData": 639,
+      "withData": 646,
       "failedPaths": [
-        {
-          "path": "Roku/all",
-          "error": "downloaded 20987904 bytes, exceeds cap 20971520 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml)",
-          "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml"
-        },
         {
           "path": "Flash/epg",
           "error": "HTTP 404 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Flash/epg.xml)",
           "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Flash/epg.xml"
+        },
+        {
+          "path": "Roku/all",
+          "error": "downloaded 20987904 bytes, exceeds cap 20971520 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml)",
+          "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml"
         },
         {
           "path": "SkyGo/epg",
@@ -37,7 +37,7 @@
       "channels": 1034,
       "files": 57,
       "regions": 57,
-      "withData": 938,
+      "withData": 941,
       "failedLists": [
         {
           "region": "EG1",
@@ -68,23 +68,23 @@
       "catalogGeneratedAt": "2026-11-12T02:03:21.745Z"
     },
     "iptvorg": {
-      "channels": 1374,
-      "withData": 666,
-      "guideKB": 9222
+      "channels": 1406,
+      "withData": 714,
+      "guideKB": 17831
     },
     "epgpw": {
-      "channels": 381,
+      "channels": 369,
       "files": 20,
-      "withData": 363
+      "withData": 359
     },
     "epgbest": {
       "skipped": "EPG_BEST_URL not set (see README)"
     }
   },
-  "channelsWithData": 2947,
-  "lastGoodChannelsWithData": 2947,
+  "channelsWithData": 2998,
+  "lastGoodChannelsWithData": 2998,
   "gate": {
-    "prevChannelsWithData": 2957,
+    "prevChannelsWithData": 2947,
     "pass": true
   },
   "scan": {
@@ -94,36 +94,17 @@
     "perChannel": {}
   },
   "repair": {
-    "clipped": 112,
-    "dropped": 42,
+    "clipped": 33,
+    "dropped": 53,
     "perChannel": {
-      "CNNIndonesia.id@SD": 20,
-      "6ter.fr@SD": 15,
-      "CNBCIndonesia.id@SD": 15,
-      "TVSPinballNetwork.us@SD": 14,
-      "Gulli.fr@SD": 12,
-      "TVSHiTops.us@SD": 10,
-      "TVSTavern.us@SD": 5,
-      "FoxSports1.us@HD": 4,
-      "TVSBoxing.us@SD": 4,
-      "TVSCipherNetwork.us@SD": 4,
-      "TVSClassicSports.us@SD": 4,
-      "TVSComedyNetwork.us@SD": 4,
-      "TVSHollywoodHistory.us@SD": 4,
-      "TVSNostalgia.us@SD": 4,
-      "TVSQuizShowNetwork.us@SD": 4,
-      "TVSSelectNetwork.us@SD": 4,
-      "TVSTallyHo.us@SD": 4,
-      "TVSTurbo.us@SD": 4,
-      "TVSWomenSports.us@SD": 4,
-      "TVSDriveInMovie.us@SD": 3,
-      "TVSMainstreet.us@SD": 3,
-      "TVSClassicMovies.us@SD": 2,
-      "TVSNostalgiaMovies.us@SD": 2,
-      "TVSWesternMovie.us@SD": 2,
-      "CodeHealthTV.bg@SD": 1,
-      "MTV.de@SD": 1,
-      "U.ru@SD": 1
+      "69c5100c3d2597380f0f6422": 22,
+      "6ter.fr@SD": 16,
+      "Gulli.fr@SD": 16,
+      "SICAltaDefinicao.pt@SD": 16,
+      "ToonamiAftermath.us@East": 12,
+      "CodeFashionTV.bg@SD": 2,
+      "619b9f16b8fee4000832d447": 1,
+      "VantageMusic.ee@UK": 1
     }
   }
 }
