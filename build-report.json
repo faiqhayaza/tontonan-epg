@@ -1,26 +1,26 @@
 {
-  "generatedAt": 1795998884509,
+  "generatedAt": 1796047655920,
   "adapters": {
     "iptvx": {
       "channels": 343,
-      "withData": 313,
-      "xmlMB": 375.3
+      "withData": 307,
+      "xmlMB": 189
     },
     "mjh": {
       "channels": 787,
       "files": 24,
       "paths": 27,
-      "withData": 645,
+      "withData": 647,
       "failedPaths": [
-        {
-          "path": "Roku/all",
-          "error": "downloaded 20987904 bytes, exceeds cap 20971520 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml)",
-          "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml"
-        },
         {
           "path": "Flash/epg",
           "error": "HTTP 404 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Flash/epg.xml)",
           "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Flash/epg.xml"
+        },
+        {
+          "path": "Roku/all",
+          "error": "downloaded 20983227 bytes, exceeds cap 20971520 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml)",
+          "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml"
         },
         {
           "path": "SkyGo/epg",
@@ -35,9 +35,9 @@
     },
     "epgshare": {
       "channels": 1034,
-      "files": 57,
-      "regions": 57,
-      "withData": 935,
+      "files": 56,
+      "regions": 56,
+      "withData": 934,
       "failedLists": [
         {
           "region": "EG1",
@@ -68,23 +68,23 @@
       "catalogGeneratedAt": "2026-11-12T02:03:21.745Z"
     },
     "iptvorg": {
-      "channels": 1398,
-      "withData": 743,
-      "guideKB": 17847
+      "channels": 1363,
+      "withData": 723,
+      "guideKB": 9573
     },
     "epgpw": {
-      "channels": 370,
+      "channels": 385,
       "files": 20,
-      "withData": 335
+      "withData": 349
     },
     "epgbest": {
       "skipped": "EPG_BEST_URL not set (see README)"
     }
   },
-  "channelsWithData": 2976,
-  "lastGoodChannelsWithData": 2976,
+  "channelsWithData": 2965,
+  "lastGoodChannelsWithData": 2965,
   "gate": {
-    "prevChannelsWithData": 2963,
+    "prevChannelsWithData": 2976,
     "pass": true
   },
   "scan": {
@@ -94,29 +94,50 @@
     "perChannel": {}
   },
   "repair": {
-    "clipped": 36,
-    "dropped": 52,
+    "clipped": 382,
+    "dropped": 54,
     "perChannel": {
-      "Gulli.fr@SD": 31,
-      "6ter.fr@SD": 18,
-      "SICAltaDefinicao.pt@SD": 13,
-      "ANT1.gr@SD": 9,
-      "MakTV.gr": 2,
-      "CartoonNetwork.us@East": 1,
-      "DiscoveryChannel.us@East": 1,
-      "Fauna.ua@SD": 1,
-      "FridayInternational.ru@Kazakhstan": 1,
-      "Gametoon.nl@SD": 1,
-      "ICTV2.ua@SD": 1,
+      "TVSPinballNetwork.us@SD": 42,
+      "TVSHiTops.us@SD": 41,
+      "TVSTavern.us@SD": 40,
+      "TVSCipherNetwork.us@SD": 21,
+      "Gulli.fr@SD": 19,
+      "ANT1.gr@SD": 17,
+      "TVSBoxing.us@SD": 16,
+      "TVSClassicSports.us@SD": 16,
+      "TVSComedyNetwork.us@SD": 16,
+      "TVSHollywoodHistory.us@SD": 16,
+      "TVSQuizShowNetwork.us@SD": 16,
+      "TVSSelectNetwork.us@SD": 16,
+      "TVSTallyHo.us@SD": 16,
+      "TVSTurbo.us@SD": 16,
+      "TVSWomenSports.us@SD": 16,
+      "TVSMainstreet.us@SD": 15,
+      "TVSNostalgia.us@SD": 15,
+      "6ter.fr@SD": 14,
+      "TVSDriveInMovie.us@SD": 9,
+      "TVSNostalgiaMovies.us@SD": 9,
+      "TVSWesternMovie.us@SD": 8,
+      "CNNIndonesia.id@SD": 7,
+      "TVSClassicMovies.us@SD": 7,
+      "FoxSports1.us@HD": 4,
+      "CNBCIndonesia.id@SD": 3,
+      "TVRuzinov.sk@SD": 3,
+      "CodeHealthTV.bg@SD": 2,
+      "UniversalCrime.us@East": 2,
+      "WorldPokerTour.us@US": 2,
+      "1Plus1International.ua@HD": 1,
+      "Bolt.ua@SD": 1,
+      "Dacha.ua@SD": 1,
+      "KusKus.ua@SD": 1,
       "MTV.de@SD": 1,
-      "Mega.ua@SD": 1,
-      "Nauka.ua@SD": 1,
-      "OTSE.ua@SD": 1,
-      "OnePlanet.ua@SD": 1,
-      "Trofei.ua@SD": 1,
-      "Zoom.ua@SD": 1,
-      "ducktv.sk@SD": 1,
-      "ducktvPLUS.sk@SD": 1
+      "MakTV.gr": 1,
+      "Muzvar.ua@SD": 1,
+      "Nickelodeon.us@East": 1,
+      "Nicktoons.us@East": 1,
+      "PershyiZahidnyi.ua@SD": 1,
+      "QuizTV.ua@SD": 1,
+      "SolMusica.es@SD": 1
     }
   }
 }
