@@ -1,16 +1,16 @@
 {
-  "generatedAt": 1796543987232,
+  "generatedAt": 1796580209999,
   "adapters": {
     "iptvx": {
       "channels": 343,
-      "withData": 331,
-      "xmlMB": 50.4
+      "withData": 335,
+      "xmlMB": 52.2
     },
     "mjh": {
       "channels": 787,
       "files": 24,
       "paths": 27,
-      "withData": 634,
+      "withData": 615,
       "failedPaths": [
         {
           "path": "Flash/epg",
@@ -37,7 +37,7 @@
       "channels": 1036,
       "files": 57,
       "regions": 57,
-      "withData": 937,
+      "withData": 921,
       "failedLists": [
         {
           "region": "EG1",
@@ -45,14 +45,14 @@
           "url": "https://epgshare01.online/epgshare01/epg_ripper_EG1.txt"
         },
         {
-          "region": "PH1",
-          "error": "HTTP 404 (https://epgshare01.online/epgshare01/epg_ripper_PH1.txt)",
-          "url": "https://epgshare01.online/epgshare01/epg_ripper_PH1.txt"
-        },
-        {
           "region": "PK1",
           "error": "HTTP 404 (https://epgshare01.online/epgshare01/epg_ripper_PK1.txt)",
           "url": "https://epgshare01.online/epgshare01/epg_ripper_PK1.txt"
+        },
+        {
+          "region": "PH1",
+          "error": "HTTP 404 (https://epgshare01.online/epgshare01/epg_ripper_PH1.txt)",
+          "url": "https://epgshare01.online/epgshare01/epg_ripper_PH1.txt"
         },
         {
           "region": "SA1",
@@ -68,23 +68,23 @@
       "catalogGeneratedAt": "2026-11-12T02:03:21.745Z"
     },
     "iptvorg": {
-      "channels": 1363,
-      "withData": 715,
-      "guideKB": 8994
+      "channels": 1408,
+      "withData": 754,
+      "guideKB": 18965
     },
     "epgpw": {
-      "channels": 379,
+      "channels": 374,
       "files": 20,
-      "withData": 372
+      "withData": 368
     },
     "epgbest": {
       "skipped": "EPG_BEST_URL not set (see README)"
     }
   },
-  "channelsWithData": 2994,
-  "lastGoodChannelsWithData": 2994,
+  "channelsWithData": 2998,
+  "lastGoodChannelsWithData": 2998,
   "gate": {
-    "prevChannelsWithData": 2969,
+    "prevChannelsWithData": 2994,
     "pass": true
   },
   "scan": {
@@ -94,38 +94,16 @@
     "perChannel": {}
   },
   "repair": {
-    "clipped": 544,
-    "dropped": 47,
+    "clipped": 18,
+    "dropped": 60,
     "perChannel": {
-      "TVSPinballNetwork.us@SD": 76,
-      "TVSHiTops.us@SD": 57,
-      "TVSNostalgia.us@SD": 42,
-      "TVSTavern.us@SD": 40,
-      "TVSCipherNetwork.us@SD": 32,
-      "TVSMainstreet.us@SD": 27,
-      "TVSBoxing.us@SD": 24,
-      "TVSClassicSports.us@SD": 24,
-      "TVSComedyNetwork.us@SD": 24,
-      "TVSHollywoodHistory.us@SD": 24,
-      "TVSQuizShowNetwork.us@SD": 24,
-      "TVSSelectNetwork.us@SD": 24,
-      "TVSTallyHo.us@SD": 24,
-      "TVSTurbo.us@SD": 24,
-      "TVSWomenSports.us@SD": 24,
-      "Gulli.fr@SD": 16,
-      "6ter.fr@SD": 15,
-      "TVSDriveInMovie.us@SD": 13,
-      "TVSNostalgiaMovies.us@SD": 11,
-      "TVSWesternMovie.us@SD": 11,
-      "TVSClassicMovies.us@SD": 10,
-      "CNNIndonesia.id@SD": 6,
-      "TVRuzinov.sk@SD": 6,
-      "FoxSports1.us@HD": 4,
-      "UniversalCrime.us@East": 3,
-      "CodeHealthTV.bg@SD": 2,
-      "SolMusica.es@SD": 2,
+      "Gulli.fr@SD": 24,
+      "69c5100c3d2597380f0f6422": 21,
+      "6ter.fr@SD": 13,
+      "SICAltaDefinicao.pt@SD": 13,
+      "CodeFashionTV.bg@SD": 5,
       "1Plus1Ukraina.ua@SD": 1,
-      "WorldPokerTour.us@US": 1
+      "64bab8ba5dc1660008969b5a": 1
     }
   }
 }
