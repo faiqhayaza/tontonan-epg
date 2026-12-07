@@ -1,16 +1,16 @@
 {
-  "generatedAt": 1796580209999,
+  "generatedAt": 1796603345326,
   "adapters": {
     "iptvx": {
       "channels": 343,
-      "withData": 335,
-      "xmlMB": 52.2
+      "withData": 323,
+      "xmlMB": 25.3
     },
     "mjh": {
       "channels": 787,
       "files": 24,
       "paths": 27,
-      "withData": 615,
+      "withData": 609,
       "failedPaths": [
         {
           "path": "Flash/epg",
@@ -18,14 +18,14 @@
           "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Flash/epg.xml"
         },
         {
+          "path": "SkyGo/epg",
+          "error": "downloaded 20975115 bytes, exceeds cap 20971520 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml)",
+          "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml"
+        },
+        {
           "path": "Roku/all",
           "error": "downloaded 20987904 bytes, exceeds cap 20971520 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml)",
           "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml"
-        },
-        {
-          "path": "SkyGo/epg",
-          "error": "downloaded 20987904 bytes, exceeds cap 20971520 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml)",
-          "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml"
         }
       ]
     },
@@ -35,9 +35,9 @@
     },
     "epgshare": {
       "channels": 1036,
-      "files": 57,
-      "regions": 57,
-      "withData": 921,
+      "files": 56,
+      "regions": 56,
+      "withData": 931,
       "failedLists": [
         {
           "region": "EG1",
@@ -68,23 +68,23 @@
       "catalogGeneratedAt": "2026-11-12T02:03:21.745Z"
     },
     "iptvorg": {
-      "channels": 1408,
-      "withData": 754,
-      "guideKB": 18965
+      "channels": 1350,
+      "withData": 712,
+      "guideKB": 9491
     },
     "epgpw": {
-      "channels": 374,
+      "channels": 381,
       "files": 20,
-      "withData": 368
+      "withData": 374
     },
     "epgbest": {
       "skipped": "EPG_BEST_URL not set (see README)"
     }
   },
-  "channelsWithData": 2998,
-  "lastGoodChannelsWithData": 2998,
+  "channelsWithData": 2954,
+  "lastGoodChannelsWithData": 2954,
   "gate": {
-    "prevChannelsWithData": 2994,
+    "prevChannelsWithData": 2998,
     "pass": true
   },
   "scan": {
@@ -94,16 +94,63 @@
     "perChannel": {}
   },
   "repair": {
-    "clipped": 18,
-    "dropped": 60,
+    "clipped": 191,
+    "dropped": 72,
     "perChannel": {
-      "Gulli.fr@SD": 24,
-      "69c5100c3d2597380f0f6422": 21,
-      "6ter.fr@SD": 13,
-      "SICAltaDefinicao.pt@SD": 13,
-      "CodeFashionTV.bg@SD": 5,
-      "1Plus1Ukraina.ua@SD": 1,
-      "64bab8ba5dc1660008969b5a": 1
+      "Gulli.fr@SD": 30,
+      "CNNIndonesia.id@SD": 21,
+      "6ter.fr@SD": 18,
+      "CNBCIndonesia.id@SD": 17,
+      "TVSPinballNetwork.us@SD": 15,
+      "TVSHiTops.us@SD": 14,
+      "TVSNostalgia.us@SD": 14,
+      "TVSMainstreet.us@SD": 11,
+      "TVSCipherNetwork.us@SD": 10,
+      "TVSTavern.us@SD": 9,
+      "TVSBoxing.us@SD": 6,
+      "TVSClassicSports.us@SD": 6,
+      "TVSComedyNetwork.us@SD": 6,
+      "TVSHollywoodHistory.us@SD": 6,
+      "TVSQuizShowNetwork.us@SD": 6,
+      "TVSSelectNetwork.us@SD": 6,
+      "TVSTallyHo.us@SD": 6,
+      "TVSTurbo.us@SD": 6,
+      "TVSWomenSports.us@SD": 6,
+      "TVRuzinov.sk@SD": 5,
+      "FoxSports1.us@HD": 4,
+      "TVSDriveInMovie.us@SD": 3,
+      "TVSNostalgiaMovies.us@SD": 3,
+      "SolMusica.es@SD": 2,
+      "TVSClassicMovies.us@SD": 2,
+      "TVSWesternMovie.us@SD": 2,
+      "UniversalCrime.us@East": 2,
+      "6sotok.ua@SD": 1,
+      "Bolt.ua@SD": 1,
+      "CartoonNetwork.us@East": 1,
+      "Channel8International.ru@SD": 1,
+      "ContinentE.ua@SD": 1,
+      "DiscoveryChannel.us@East": 1,
+      "EspresoTV.ua@SD": 1,
+      "Fauna.ua@SD": 1,
+      "FridayInternational.ru@Kazakhstan": 1,
+      "Gametoon.nl@SD": 1,
+      "HopeChannelUkraine.ua@SD": 1,
+      "MTV.de@SD": 1,
+      "Mega.ua@SD": 1,
+      "Nauka.ua@SD": 1,
+      "NikiJunior.ua@SD": 1,
+      "NikiKids.ua@SD": 1,
+      "OTSE.ua@SD": 1,
+      "OnePlanet.ua@SD": 1,
+      "PLUSPLUS.ua@SD": 1,
+      "RugbyPassTV.uk@SD": 1,
+      "STV.by@HD": 1,
+      "TraceSportStars.fr@HD": 1,
+      "Trofei.ua@SD": 1,
+      "WorldPokerTour.us@US": 1,
+      "Zoom.ua@SD": 1,
+      "ducktv.sk@SD": 1,
+      "ducktvPLUS.sk@SD": 1
     }
   }
 }
