@@ -1,10 +1,10 @@
 {
-  "generatedAt": 1797502489341,
+  "generatedAt": 1797530501651,
   "adapters": {
     "iptvx": {
       "channels": 343,
       "withData": 332,
-      "xmlMB": 158.1
+      "xmlMB": 158.8
     },
     "mjh": {
       "channels": 787,
@@ -13,14 +13,14 @@
       "withData": 647,
       "failedPaths": [
         {
-          "path": "Flash/epg",
-          "error": "HTTP 404 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Flash/epg.xml)",
-          "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Flash/epg.xml"
-        },
-        {
           "path": "Roku/all",
           "error": "downloaded 20987904 bytes, exceeds cap 20971520 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml)",
           "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml"
+        },
+        {
+          "path": "Flash/epg",
+          "error": "HTTP 404 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Flash/epg.xml)",
+          "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Flash/epg.xml"
         },
         {
           "path": "SkyGo/epg",
@@ -37,7 +37,7 @@
       "channels": 1034,
       "files": 57,
       "regions": 57,
-      "withData": 919,
+      "withData": 913,
       "failedLists": [
         {
           "region": "EG1",
@@ -50,14 +50,14 @@
           "url": "https://epgshare01.online/epgshare01/epg_ripper_PH1.txt"
         },
         {
-          "region": "SA1",
-          "error": "HTTP 404 (https://epgshare01.online/epgshare01/epg_ripper_SA1.txt)",
-          "url": "https://epgshare01.online/epgshare01/epg_ripper_SA1.txt"
-        },
-        {
           "region": "PK1",
           "error": "HTTP 404 (https://epgshare01.online/epgshare01/epg_ripper_PK1.txt)",
           "url": "https://epgshare01.online/epgshare01/epg_ripper_PK1.txt"
+        },
+        {
+          "region": "SA1",
+          "error": "HTTP 404 (https://epgshare01.online/epgshare01/epg_ripper_SA1.txt)",
+          "url": "https://epgshare01.online/epgshare01/epg_ripper_SA1.txt"
         },
         {
           "region": "VOA1",
@@ -68,23 +68,23 @@
       "catalogGeneratedAt": "2026-11-12T02:03:21.745Z"
     },
     "iptvorg": {
-      "channels": 1406,
-      "withData": 677,
-      "guideKB": 17973
+      "channels": 1379,
+      "withData": 723,
+      "guideKB": 9961
     },
     "epgpw": {
-      "channels": 370,
+      "channels": 382,
       "files": 20,
-      "withData": 367
+      "withData": 379
     },
     "epgbest": {
       "skipped": "EPG_BEST_URL not set (see README)"
     }
   },
-  "channelsWithData": 2947,
-  "lastGoodChannelsWithData": 2947,
+  "channelsWithData": 2999,
+  "lastGoodChannelsWithData": 2999,
   "gate": {
-    "prevChannelsWithData": 2972,
+    "prevChannelsWithData": 2947,
     "pass": true
   },
   "scan": {
@@ -94,17 +94,35 @@
     "perChannel": {}
   },
   "repair": {
-    "clipped": 19,
-    "dropped": 112,
+    "clipped": 285,
+    "dropped": 49,
     "perChannel": {
-      "90sKidsTV2.us@SD": 37,
-      "Gulli.fr@SD": 32,
-      "69c5100c3d2597380f0f6422": 21,
-      "6ter.fr@SD": 20,
-      "SICAltaDefinicao.pt@SD": 14,
-      "CodeFashionTV.bg@SD": 4,
-      "CodeHealthTV.bg@SD": 2,
-      "AmericasTestKitchen.us@SD": 1
+      "TVSPinballNetwork.us@SD": 37,
+      "TVSHiTops.us@SD": 26,
+      "Gulli.fr@SD": 22,
+      "TVSCipherNetwork.us@SD": 21,
+      "TVSMainstreet.us@SD": 21,
+      "TVSNostalgia.us@SD": 21,
+      "TVSTavern.us@SD": 20,
+      "6ter.fr@SD": 18,
+      "TVSDriveInMovie.us@SD": 18,
+      "TVSBoxing.us@SD": 11,
+      "TVSClassicSports.us@SD": 11,
+      "TVSComedyNetwork.us@SD": 11,
+      "TVSHollywoodHistory.us@SD": 11,
+      "TVSQuizShowNetwork.us@SD": 11,
+      "TVSSelectNetwork.us@SD": 11,
+      "TVSTallyHo.us@SD": 11,
+      "TVSTurbo.us@SD": 11,
+      "TVSWomenSports.us@SD": 11,
+      "TVSWesternMovie.us@SD": 7,
+      "TVSClassicMovies.us@SD": 6,
+      "TVSNostalgiaMovies.us@SD": 5,
+      "CNBCIndonesia.id@SD": 4,
+      "FoxSports1.us@HD": 4,
+      "TVRuzinov.sk@SD": 2,
+      "Zvezda.ru@SD": 2,
+      "FridayInternational.ru@Kazakhstan": 1
     }
   }
 }
