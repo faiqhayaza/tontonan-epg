@@ -1,10 +1,10 @@
 {
-  "generatedAt": 1797850801107,
+  "generatedAt": 1797887642871,
   "adapters": {
     "iptvx": {
       "channels": 343,
-      "withData": 335,
-      "xmlMB": 159.9
+      "withData": 336,
+      "xmlMB": 168.4
     },
     "mjh": {
       "channels": 787,
@@ -13,14 +13,14 @@
       "withData": 647,
       "failedPaths": [
         {
-          "path": "Roku/all",
-          "error": "downloaded 20987904 bytes, exceeds cap 20971520 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml)",
-          "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml"
-        },
-        {
           "path": "Flash/epg",
           "error": "HTTP 404 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Flash/epg.xml)",
           "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Flash/epg.xml"
+        },
+        {
+          "path": "Roku/all",
+          "error": "downloaded 20987904 bytes, exceeds cap 20971520 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml)",
+          "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml"
         },
         {
           "path": "SkyGo/epg",
@@ -37,7 +37,7 @@
       "channels": 1034,
       "files": 57,
       "regions": 57,
-      "withData": 920,
+      "withData": 907,
       "failedLists": [
         {
           "region": "EG1",
@@ -45,14 +45,14 @@
           "url": "https://epgshare01.online/epgshare01/epg_ripper_EG1.txt"
         },
         {
-          "region": "PH1",
-          "error": "HTTP 404 (https://epgshare01.online/epgshare01/epg_ripper_PH1.txt)",
-          "url": "https://epgshare01.online/epgshare01/epg_ripper_PH1.txt"
-        },
-        {
           "region": "PK1",
           "error": "HTTP 404 (https://epgshare01.online/epgshare01/epg_ripper_PK1.txt)",
           "url": "https://epgshare01.online/epgshare01/epg_ripper_PK1.txt"
+        },
+        {
+          "region": "PH1",
+          "error": "HTTP 404 (https://epgshare01.online/epgshare01/epg_ripper_PH1.txt)",
+          "url": "https://epgshare01.online/epgshare01/epg_ripper_PH1.txt"
         },
         {
           "region": "SA1",
@@ -68,23 +68,23 @@
       "catalogGeneratedAt": "2026-11-12T02:03:21.745Z"
     },
     "iptvorg": {
-      "channels": 1411,
-      "withData": 754,
-      "guideKB": 19830
+      "channels": 1356,
+      "withData": 710,
+      "guideKB": 9656
     },
     "epgpw": {
-      "channels": 383,
+      "channels": 389,
       "files": 20,
-      "withData": 375
+      "withData": 381
     },
     "epgbest": {
       "skipped": "EPG_BEST_URL not set (see README)"
     }
   },
-  "channelsWithData": 3036,
-  "lastGoodChannelsWithData": 3036,
+  "channelsWithData": 2986,
+  "lastGoodChannelsWithData": 2986,
   "gate": {
-    "prevChannelsWithData": 2990,
+    "prevChannelsWithData": 3036,
     "pass": true
   },
   "scan": {
@@ -94,18 +94,36 @@
     "perChannel": {}
   },
   "repair": {
-    "clipped": 7,
-    "dropped": 99,
+    "clipped": 166,
+    "dropped": 38,
     "perChannel": {
-      "90sKidsTV2.us@SD": 36,
-      "69c5100c3d2597380f0f6422": 22,
-      "6ter.fr@SD": 19,
-      "Gulli.fr@SD": 18,
-      "CodeFashionTV.bg@SD": 6,
-      "CodeHealthTV.bg@SD": 2,
+      "TVSPinballNetwork.us@SD": 23,
+      "6ter.fr@SD": 17,
+      "TVSHiTops.us@SD": 17,
+      "TVSTavern.us@SD": 16,
+      "Gulli.fr@SD": 14,
+      "CNNIndonesia.id@SD": 10,
+      "TVSCipherNetwork.us@SD": 10,
+      "TVSBoxing.us@SD": 7,
+      "TVSClassicSports.us@SD": 7,
+      "TVSComedyNetwork.us@SD": 7,
+      "TVSHollywoodHistory.us@SD": 7,
+      "TVSMainstreet.us@SD": 7,
+      "TVSQuizShowNetwork.us@SD": 7,
+      "TVSSelectNetwork.us@SD": 7,
+      "TVSTallyHo.us@SD": 7,
+      "TVSTurbo.us@SD": 7,
+      "TVSWomenSports.us@SD": 7,
+      "TVSNostalgia.us@SD": 5,
+      "FoxSports1.us@HD": 4,
+      "TVSDriveInMovie.us@SD": 4,
+      "TVSWesternMovie.us@SD": 4,
+      "TVSClassicMovies.us@SD": 3,
+      "TVSNostalgiaMovies.us@SD": 3,
       "Dacha.ua@SD": 1,
       "FridayInternational.ru@Kazakhstan": 1,
-      "MTV.de@SD": 1
+      "MTV.de@SD": 1,
+      "TVRuzinov.sk@SD": 1
     }
   }
 }
