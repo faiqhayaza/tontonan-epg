@@ -1,10 +1,10 @@
 {
-  "generatedAt": 1798076327948,
+  "generatedAt": 1798109257162,
   "adapters": {
     "iptvx": {
       "channels": 343,
       "withData": 333,
-      "xmlMB": 168.9
+      "xmlMB": 165.6
     },
     "mjh": {
       "channels": 787,
@@ -13,14 +13,14 @@
       "withData": 646,
       "failedPaths": [
         {
-          "path": "Flash/epg",
-          "error": "HTTP 404 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Flash/epg.xml)",
-          "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Flash/epg.xml"
-        },
-        {
           "path": "Roku/all",
           "error": "downloaded 20987904 bytes, exceeds cap 20971520 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml)",
           "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml"
+        },
+        {
+          "path": "Flash/epg",
+          "error": "HTTP 404 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Flash/epg.xml)",
+          "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Flash/epg.xml"
         },
         {
           "path": "SkyGo/epg",
@@ -37,7 +37,7 @@
       "channels": 1034,
       "files": 56,
       "regions": 56,
-      "withData": 916,
+      "withData": 922,
       "failedLists": [
         {
           "region": "EG1",
@@ -45,14 +45,14 @@
           "url": "https://epgshare01.online/epgshare01/epg_ripper_EG1.txt"
         },
         {
-          "region": "PK1",
-          "error": "HTTP 404 (https://epgshare01.online/epgshare01/epg_ripper_PK1.txt)",
-          "url": "https://epgshare01.online/epgshare01/epg_ripper_PK1.txt"
-        },
-        {
           "region": "PH1",
           "error": "HTTP 404 (https://epgshare01.online/epgshare01/epg_ripper_PH1.txt)",
           "url": "https://epgshare01.online/epgshare01/epg_ripper_PH1.txt"
+        },
+        {
+          "region": "PK1",
+          "error": "HTTP 404 (https://epgshare01.online/epgshare01/epg_ripper_PK1.txt)",
+          "url": "https://epgshare01.online/epgshare01/epg_ripper_PK1.txt"
         },
         {
           "region": "SA1",
@@ -68,23 +68,23 @@
       "catalogGeneratedAt": "2026-11-12T02:03:21.745Z"
     },
     "iptvorg": {
-      "channels": 1400,
-      "withData": 727,
-      "guideKB": 18617
+      "channels": 1358,
+      "withData": 704,
+      "guideKB": 9429
     },
     "epgpw": {
-      "channels": 377,
+      "channels": 381,
       "files": 20,
-      "withData": 372
+      "withData": 376
     },
     "epgbest": {
       "skipped": "EPG_BEST_URL not set (see README)"
     }
   },
-  "channelsWithData": 2999,
-  "lastGoodChannelsWithData": 2999,
+  "channelsWithData": 2986,
+  "lastGoodChannelsWithData": 2986,
   "gate": {
-    "prevChannelsWithData": 2980,
+    "prevChannelsWithData": 2999,
     "pass": true
   },
   "scan": {
@@ -94,15 +94,37 @@
     "perChannel": {}
   },
   "repair": {
-    "clipped": 2,
-    "dropped": 84,
+    "clipped": 493,
+    "dropped": 56,
     "perChannel": {
-      "90sKidsTV2.us@SD": 35,
-      "69c5100c3d2597380f0f6422": 19,
-      "Gulli.fr@SD": 16,
-      "6ter.fr@SD": 14,
-      "FridayInternational.ru@Kazakhstan": 1,
-      "MTV.de@SD": 1
+      "TVSPinballNetwork.us@SD": 61,
+      "TVSHiTops.us@SD": 49,
+      "TVSMainstreet.us@SD": 42,
+      "TVSCipherNetwork.us@SD": 36,
+      "TVSNostalgia.us@SD": 35,
+      "TVSTavern.us@SD": 25,
+      "Gulli.fr@SD": 22,
+      "TVSBoxing.us@SD": 21,
+      "TVSClassicSports.us@SD": 21,
+      "TVSComedyNetwork.us@SD": 21,
+      "TVSHollywoodHistory.us@SD": 21,
+      "TVSQuizShowNetwork.us@SD": 21,
+      "TVSSelectNetwork.us@SD": 21,
+      "TVSTallyHo.us@SD": 21,
+      "TVSTurbo.us@SD": 21,
+      "TVSWomenSports.us@SD": 21,
+      "6ter.fr@SD": 19,
+      "TVSClassicMovies.us@SD": 13,
+      "TVSWesternMovie.us@SD": 13,
+      "TVSDriveInMovie.us@SD": 12,
+      "TVSNostalgiaMovies.us@SD": 12,
+      "CNBCIndonesia.id@SD": 6,
+      "TVRuzinov.sk@SD": 5,
+      "FoxSports1.us@HD": 4,
+      "CNNIndonesia.id@SD": 2,
+      "SolMusica.es@SD": 2,
+      "MTV.de@SD": 1,
+      "U.ru@SD": 1
     }
   }
 }
