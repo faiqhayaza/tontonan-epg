@@ -1,10 +1,10 @@
 {
-  "generatedAt": 1798224923997,
+  "generatedAt": 1798248446691,
   "adapters": {
     "iptvx": {
       "channels": 343,
-      "withData": 336,
-      "xmlMB": 162.4
+      "withData": 333,
+      "xmlMB": 163.1
     },
     "mjh": {
       "channels": 787,
@@ -24,7 +24,7 @@
         },
         {
           "path": "SkyGo/epg",
-          "error": "downloaded 20987904 bytes, exceeds cap 20971520 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml)",
+          "error": "downloaded 20980582 bytes, exceeds cap 20971520 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml)",
           "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml"
         }
       ]
@@ -34,10 +34,10 @@
       "withData": 5
     },
     "epgshare": {
-      "channels": 1031,
+      "channels": 1009,
       "files": 56,
       "regions": 56,
-      "withData": 922,
+      "withData": 932,
       "failedLists": [
         {
           "region": "EG1",
@@ -68,23 +68,23 @@
       "catalogGeneratedAt": "2026-11-12T02:03:21.745Z"
     },
     "iptvorg": {
-      "channels": 1372,
-      "withData": 731,
-      "guideKB": 9608
+      "channels": 1401,
+      "withData": 730,
+      "guideKB": 19178
     },
     "epgpw": {
-      "channels": 381,
+      "channels": 375,
       "files": 20,
-      "withData": 363
+      "withData": 359
     },
     "epgbest": {
       "skipped": "EPG_BEST_URL not set (see README)"
     }
   },
-  "channelsWithData": 3003,
-  "lastGoodChannelsWithData": 3003,
+  "channelsWithData": 3005,
+  "lastGoodChannelsWithData": 3005,
   "gate": {
-    "prevChannelsWithData": 3025,
+    "prevChannelsWithData": 3003,
     "pass": true
   },
   "scan": {
@@ -94,40 +94,15 @@
     "perChannel": {}
   },
   "repair": {
-    "clipped": 269,
-    "dropped": 43,
+    "clipped": 5,
+    "dropped": 81,
     "perChannel": {
-      "TVSPinballNetwork.us@SD": 35,
-      "TVSHiTops.us@SD": 24,
-      "TVSMainstreet.us@SD": 19,
-      "CNBCIndonesia.id@SD": 18,
-      "TVSNostalgia.us@SD": 18,
-      "TVSTavern.us@SD": 17,
-      "6ter.fr@SD": 14,
-      "CNNIndonesia.id@SD": 12,
-      "Gulli.fr@SD": 11,
-      "TVSCipherNetwork.us@SD": 11,
-      "TVSBoxing.us@SD": 10,
-      "TVSClassicSports.us@SD": 10,
-      "TVSComedyNetwork.us@SD": 10,
-      "TVSHollywoodHistory.us@SD": 10,
-      "TVSQuizShowNetwork.us@SD": 10,
-      "TVSSelectNetwork.us@SD": 10,
-      "TVSTallyHo.us@SD": 10,
-      "TVSTurbo.us@SD": 10,
-      "TVSWomenSports.us@SD": 10,
-      "ToonamiAftermath.us@East": 8,
-      "ANT1.gr@SD": 5,
-      "TVSClassicMovies.us@SD": 5,
-      "TVSDriveInMovie.us@SD": 5,
-      "TVSNostalgiaMovies.us@SD": 5,
-      "TVSWesternMovie.us@SD": 5,
-      "FoxSports1.us@HD": 4,
-      "TVRuzinov.sk@SD": 2,
+      "90sKidsTV2.us@SD": 34,
+      "69c5100c3d2597380f0f6422": 20,
+      "6ter.fr@SD": 15,
+      "Gulli.fr@SD": 15,
       "FridayInternational.ru@Kazakhstan": 1,
-      "MTV.de@SD": 1,
-      "SolMusica.es@SD": 1,
-      "UniversalCrime.us@East": 1
+      "MTV.de@SD": 1
     }
   }
 }
