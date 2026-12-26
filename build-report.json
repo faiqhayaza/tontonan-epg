@@ -1,17 +1,32 @@
 {
-  "generatedAt": 1798248446691,
+  "generatedAt": 1798280802365,
   "adapters": {
     "iptvx": {
       "channels": 343,
-      "withData": 333,
-      "xmlMB": 163.1
+      "withData": 335,
+      "xmlMB": 135.3
     },
     "mjh": {
       "channels": 787,
-      "files": 24,
+      "files": 21,
       "paths": 27,
-      "withData": 646,
+      "withData": 459,
       "failedPaths": [
+        {
+          "path": "Plex/us",
+          "error": "HTTP 503 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Plex/us.xml)",
+          "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Plex/us.xml"
+        },
+        {
+          "path": "PlutoTV/us",
+          "error": "HTTP 503 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/us.xml)",
+          "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/us.xml"
+        },
+        {
+          "path": "Plex/au",
+          "error": "HTTP 503 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Plex/au.xml)",
+          "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Plex/au.xml"
+        },
         {
           "path": "Flash/epg",
           "error": "HTTP 404 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Flash/epg.xml)",
@@ -24,7 +39,7 @@
         },
         {
           "path": "SkyGo/epg",
-          "error": "downloaded 20980582 bytes, exceeds cap 20971520 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml)",
+          "error": "downloaded 20987904 bytes, exceeds cap 20971520 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml)",
           "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml"
         }
       ]
@@ -34,10 +49,10 @@
       "withData": 5
     },
     "epgshare": {
-      "channels": 1009,
-      "files": 56,
-      "regions": 56,
-      "withData": 932,
+      "channels": 1020,
+      "files": 55,
+      "regions": 55,
+      "withData": 934,
       "failedLists": [
         {
           "region": "EG1",
@@ -68,23 +83,23 @@
       "catalogGeneratedAt": "2026-11-12T02:03:21.745Z"
     },
     "iptvorg": {
-      "channels": 1401,
-      "withData": 730,
-      "guideKB": 19178
+      "channels": 1373,
+      "withData": 698,
+      "guideKB": 9203
     },
     "epgpw": {
-      "channels": 375,
+      "channels": 383,
       "files": 20,
-      "withData": 359
+      "withData": 376
     },
     "epgbest": {
       "skipped": "EPG_BEST_URL not set (see README)"
     }
   },
-  "channelsWithData": 3005,
-  "lastGoodChannelsWithData": 3005,
+  "channelsWithData": 2807,
+  "lastGoodChannelsWithData": 2807,
   "gate": {
-    "prevChannelsWithData": 3003,
+    "prevChannelsWithData": 3005,
     "pass": true
   },
   "scan": {
@@ -94,15 +109,37 @@
     "perChannel": {}
   },
   "repair": {
-    "clipped": 5,
-    "dropped": 81,
+    "clipped": 481,
+    "dropped": 50,
     "perChannel": {
-      "90sKidsTV2.us@SD": 34,
-      "69c5100c3d2597380f0f6422": 20,
-      "6ter.fr@SD": 15,
-      "Gulli.fr@SD": 15,
-      "FridayInternational.ru@Kazakhstan": 1,
-      "MTV.de@SD": 1
+      "TVSPinballNetwork.us@SD": 60,
+      "TVSHiTops.us@SD": 50,
+      "TVSTavern.us@SD": 37,
+      "TVSCipherNetwork.us@SD": 24,
+      "TVSNostalgia.us@SD": 23,
+      "ToonamiAftermath.us@East": 23,
+      "TVSBoxing.us@SD": 21,
+      "TVSClassicSports.us@SD": 21,
+      "TVSComedyNetwork.us@SD": 21,
+      "TVSHollywoodHistory.us@SD": 21,
+      "TVSQuizShowNetwork.us@SD": 21,
+      "TVSSelectNetwork.us@SD": 21,
+      "TVSTallyHo.us@SD": 21,
+      "TVSTurbo.us@SD": 21,
+      "TVSWomenSports.us@SD": 21,
+      "Gulli.fr@SD": 20,
+      "TVSMainstreet.us@SD": 18,
+      "6ter.fr@SD": 13,
+      "CNNIndonesia.id@SD": 13,
+      "CNBCIndonesia.id@SD": 10,
+      "TVSDriveInMovie.us@SD": 10,
+      "TVSNostalgiaMovies.us@SD": 10,
+      "TVSClassicMovies.us@SD": 9,
+      "TVSWesternMovie.us@SD": 9,
+      "TVRuzinov.sk@SD": 5,
+      "FoxSports1.us@HD": 4,
+      "SolMusica.es@SD": 2,
+      "UniversalCrime.us@East": 2
     }
   }
 }
