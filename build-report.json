@@ -1,32 +1,17 @@
 {
-  "generatedAt": 1798280802365,
+  "generatedAt": 1798307279404,
   "adapters": {
     "iptvx": {
       "channels": 343,
-      "withData": 335,
-      "xmlMB": 135.3
+      "withData": 336,
+      "xmlMB": 136.7
     },
     "mjh": {
       "channels": 787,
-      "files": 21,
+      "files": 24,
       "paths": 27,
-      "withData": 459,
+      "withData": 646,
       "failedPaths": [
-        {
-          "path": "Plex/us",
-          "error": "HTTP 503 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Plex/us.xml)",
-          "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Plex/us.xml"
-        },
-        {
-          "path": "PlutoTV/us",
-          "error": "HTTP 503 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/us.xml)",
-          "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/us.xml"
-        },
-        {
-          "path": "Plex/au",
-          "error": "HTTP 503 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Plex/au.xml)",
-          "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Plex/au.xml"
-        },
         {
           "path": "Flash/epg",
           "error": "HTTP 404 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Flash/epg.xml)",
@@ -49,10 +34,10 @@
       "withData": 5
     },
     "epgshare": {
-      "channels": 1020,
-      "files": 55,
-      "regions": 55,
-      "withData": 934,
+      "channels": 977,
+      "files": 48,
+      "regions": 48,
+      "withData": 894,
       "failedLists": [
         {
           "region": "EG1",
@@ -70,36 +55,116 @@
           "url": "https://epgshare01.online/epgshare01/epg_ripper_PK1.txt"
         },
         {
+          "region": "SG1",
+          "error": "HTTP 429 (https://epgshare01.online/epgshare01/epg_ripper_SG1.txt)",
+          "url": "https://epgshare01.online/epgshare01/epg_ripper_SG1.txt"
+        },
+        {
           "region": "SA1",
           "error": "HTTP 404 (https://epgshare01.online/epgshare01/epg_ripper_SA1.txt)",
           "url": "https://epgshare01.online/epgshare01/epg_ripper_SA1.txt"
         },
         {
+          "region": "SA2",
+          "error": "HTTP 429 (https://epgshare01.online/epgshare01/epg_ripper_SA2.txt)",
+          "url": "https://epgshare01.online/epgshare01/epg_ripper_SA2.txt"
+        },
+        {
+          "region": "SE1",
+          "error": "HTTP 429 (https://epgshare01.online/epgshare01/epg_ripper_SE1.txt)",
+          "url": "https://epgshare01.online/epgshare01/epg_ripper_SE1.txt"
+        },
+        {
+          "region": "SK1",
+          "error": "HTTP 429 (https://epgshare01.online/epgshare01/epg_ripper_SK1.txt)",
+          "url": "https://epgshare01.online/epgshare01/epg_ripper_SK1.txt"
+        },
+        {
+          "region": "SPORTKLUB1",
+          "error": "HTTP 429 (https://epgshare01.online/epgshare01/epg_ripper_SPORTKLUB1.txt)",
+          "url": "https://epgshare01.online/epgshare01/epg_ripper_SPORTKLUB1.txt"
+        },
+        {
+          "region": "TBNPLUS1",
+          "error": "HTTP 429 (https://epgshare01.online/epgshare01/epg_ripper_TBNPLUS1.txt)",
+          "url": "https://epgshare01.online/epgshare01/epg_ripper_TBNPLUS1.txt"
+        },
+        {
+          "region": "SSPORTPLUS1",
+          "error": "HTTP 429 (https://epgshare01.online/epgshare01/epg_ripper_SSPORTPLUS1.txt)",
+          "url": "https://epgshare01.online/epgshare01/epg_ripper_SSPORTPLUS1.txt"
+        },
+        {
+          "region": "SV1",
+          "error": "HTTP 429 (https://epgshare01.online/epgshare01/epg_ripper_SV1.txt)",
+          "url": "https://epgshare01.online/epgshare01/epg_ripper_SV1.txt"
+        },
+        {
+          "region": "TH1",
+          "error": "HTTP 429 (https://epgshare01.online/epgshare01/epg_ripper_TH1.txt)",
+          "url": "https://epgshare01.online/epgshare01/epg_ripper_TH1.txt"
+        },
+        {
+          "region": "THESPORTPLUS1",
+          "error": "HTTP 429 (https://epgshare01.online/epgshare01/epg_ripper_THESPORTPLUS1.txt)",
+          "url": "https://epgshare01.online/epgshare01/epg_ripper_THESPORTPLUS1.txt"
+        },
+        {
+          "region": "TR1",
+          "error": "HTTP 429 (https://epgshare01.online/epgshare01/epg_ripper_TR1.txt)",
+          "url": "https://epgshare01.online/epgshare01/epg_ripper_TR1.txt"
+        },
+        {
+          "region": "UA1",
+          "error": "HTTP 429 (https://epgshare01.online/epgshare01/epg_ripper_UA1.txt)",
+          "url": "https://epgshare01.online/epgshare01/epg_ripper_UA1.txt"
+        },
+        {
+          "region": "UY1",
+          "error": "HTTP 429 (https://epgshare01.online/epgshare01/epg_ripper_UY1.txt)",
+          "url": "https://epgshare01.online/epgshare01/epg_ripper_UY1.txt"
+        },
+        {
+          "region": "VN1",
+          "error": "HTTP 429 (https://epgshare01.online/epgshare01/epg_ripper_VN1.txt)",
+          "url": "https://epgshare01.online/epgshare01/epg_ripper_VN1.txt"
+        },
+        {
+          "region": "ZA1",
+          "error": "HTTP 429 (https://epgshare01.online/epgshare01/epg_ripper_ZA1.txt)",
+          "url": "https://epgshare01.online/epgshare01/epg_ripper_ZA1.txt"
+        },
+        {
+          "region": "WHALETVPLUS1",
+          "error": "HTTP 429 (https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.txt)",
+          "url": "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.txt"
+        },
+        {
           "region": "VOA1",
-          "error": "HTTP 404 (https://epgshare01.online/epgshare01/epg_ripper_VOA1.txt)",
+          "error": "HTTP 429 (https://epgshare01.online/epgshare01/epg_ripper_VOA1.txt)",
           "url": "https://epgshare01.online/epgshare01/epg_ripper_VOA1.txt"
         }
       ],
       "catalogGeneratedAt": "2026-11-12T02:03:21.745Z"
     },
     "iptvorg": {
-      "channels": 1373,
-      "withData": 698,
-      "guideKB": 9203
+      "channels": 1403,
+      "withData": 711,
+      "guideKB": 18749
     },
     "epgpw": {
-      "channels": 383,
+      "channels": 391,
       "files": 20,
-      "withData": 376
+      "withData": 384
     },
     "epgbest": {
       "skipped": "EPG_BEST_URL not set (see README)"
     }
   },
-  "channelsWithData": 2807,
-  "lastGoodChannelsWithData": 2807,
+  "channelsWithData": 2976,
+  "lastGoodChannelsWithData": 2976,
   "gate": {
-    "prevChannelsWithData": 3005,
+    "prevChannelsWithData": 2807,
     "pass": true
   },
   "scan": {
@@ -109,37 +174,18 @@
     "perChannel": {}
   },
   "repair": {
-    "clipped": 481,
-    "dropped": 50,
+    "clipped": 9,
+    "dropped": 89,
     "perChannel": {
-      "TVSPinballNetwork.us@SD": 60,
-      "TVSHiTops.us@SD": 50,
-      "TVSTavern.us@SD": 37,
-      "TVSCipherNetwork.us@SD": 24,
-      "TVSNostalgia.us@SD": 23,
-      "ToonamiAftermath.us@East": 23,
-      "TVSBoxing.us@SD": 21,
-      "TVSClassicSports.us@SD": 21,
-      "TVSComedyNetwork.us@SD": 21,
-      "TVSHollywoodHistory.us@SD": 21,
-      "TVSQuizShowNetwork.us@SD": 21,
-      "TVSSelectNetwork.us@SD": 21,
-      "TVSTallyHo.us@SD": 21,
-      "TVSTurbo.us@SD": 21,
-      "TVSWomenSports.us@SD": 21,
-      "Gulli.fr@SD": 20,
-      "TVSMainstreet.us@SD": 18,
-      "6ter.fr@SD": 13,
-      "CNNIndonesia.id@SD": 13,
-      "CNBCIndonesia.id@SD": 10,
-      "TVSDriveInMovie.us@SD": 10,
-      "TVSNostalgiaMovies.us@SD": 10,
-      "TVSClassicMovies.us@SD": 9,
-      "TVSWesternMovie.us@SD": 9,
-      "TVRuzinov.sk@SD": 5,
-      "FoxSports1.us@HD": 4,
-      "SolMusica.es@SD": 2,
-      "UniversalCrime.us@East": 2
+      "90sKidsTV2.us@SD": 37,
+      "69c5100c3d2597380f0f6422": 21,
+      "6ter.fr@SD": 16,
+      "Gulli.fr@SD": 16,
+      "CodeFashionTV.bg@SD": 4,
+      "1Plus1Ukraina.ua@SD": 1,
+      "CodeHealthTV.bg@SD": 1,
+      "FridayInternational.ru@Kazakhstan": 1,
+      "MTV.de@SD": 1
     }
   }
 }
