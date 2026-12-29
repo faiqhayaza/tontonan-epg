@@ -1,16 +1,16 @@
 {
-  "generatedAt": 1798529478080,
+  "generatedAt": 1798565329060,
   "adapters": {
     "iptvx": {
       "channels": 343,
-      "withData": 329,
-      "xmlMB": 155.3
+      "withData": 335,
+      "xmlMB": 157.2
     },
     "mjh": {
       "channels": 787,
       "files": 23,
       "paths": 27,
-      "withData": 621,
+      "withData": 637,
       "failedPaths": [
         {
           "path": "Flash/epg",
@@ -29,7 +29,7 @@
         },
         {
           "path": "SkyGo/epg",
-          "error": "downloaded 20982869 bytes, exceeds cap 20971520 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml)",
+          "error": "downloaded 20987904 bytes, exceeds cap 20971520 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml)",
           "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml"
         }
       ]
@@ -39,10 +39,10 @@
       "withData": 5
     },
     "epgshare": {
-      "channels": 1014,
+      "channels": 1012,
       "files": 56,
       "regions": 56,
-      "withData": 938,
+      "withData": 935,
       "failedLists": [
         {
           "region": "EG1",
@@ -50,14 +50,14 @@
           "url": "https://epgshare01.online/epgshare01/epg_ripper_EG1.txt"
         },
         {
-          "region": "PH1",
-          "error": "HTTP 404 (https://epgshare01.online/epgshare01/epg_ripper_PH1.txt)",
-          "url": "https://epgshare01.online/epgshare01/epg_ripper_PH1.txt"
-        },
-        {
           "region": "PK1",
           "error": "HTTP 404 (https://epgshare01.online/epgshare01/epg_ripper_PK1.txt)",
           "url": "https://epgshare01.online/epgshare01/epg_ripper_PK1.txt"
+        },
+        {
+          "region": "PH1",
+          "error": "HTTP 404 (https://epgshare01.online/epgshare01/epg_ripper_PH1.txt)",
+          "url": "https://epgshare01.online/epgshare01/epg_ripper_PH1.txt"
         },
         {
           "region": "SA1",
@@ -73,23 +73,23 @@
       "catalogGeneratedAt": "2026-11-12T02:03:21.745Z"
     },
     "iptvorg": {
-      "channels": 1398,
-      "withData": 706,
-      "guideKB": 18065
+      "channels": 1350,
+      "withData": 684,
+      "guideKB": 9264
     },
     "epgpw": {
-      "channels": 378,
+      "channels": 380,
       "files": 20,
-      "withData": 347
+      "withData": 346
     },
     "epgbest": {
       "skipped": "EPG_BEST_URL not set (see README)"
     }
   },
-  "channelsWithData": 2946,
-  "lastGoodChannelsWithData": 2946,
+  "channelsWithData": 2942,
+  "lastGoodChannelsWithData": 2942,
   "gate": {
-    "prevChannelsWithData": 2915,
+    "prevChannelsWithData": 2946,
     "pass": true
   },
   "scan": {
@@ -99,14 +99,37 @@
     "perChannel": {}
   },
   "repair": {
-    "clipped": 5,
-    "dropped": 96,
+    "clipped": 300,
+    "dropped": 40,
     "perChannel": {
-      "90sKidsTV2.us@SD": 36,
-      "6ter.fr@SD": 25,
-      "69c5100c3d2597380f0f6422": 21,
-      "Gulli.fr@SD": 18,
-      "1Plus1Ukraina.ua@SD": 1
+      "TVSPinballNetwork.us@SD": 37,
+      "TVSTavern.us@SD": 30,
+      "TVSHiTops.us@SD": 28,
+      "TVSNostalgia.us@SD": 21,
+      "TVSDriveInMovie.us@SD": 19,
+      "6ter.fr@SD": 18,
+      "TVSCipherNetwork.us@SD": 15,
+      "CNNIndonesia.id@SD": 14,
+      "Gulli.fr@SD": 13,
+      "TVSBoxing.us@SD": 12,
+      "TVSClassicSports.us@SD": 12,
+      "TVSComedyNetwork.us@SD": 12,
+      "TVSHollywoodHistory.us@SD": 12,
+      "TVSQuizShowNetwork.us@SD": 12,
+      "TVSSelectNetwork.us@SD": 12,
+      "TVSTallyHo.us@SD": 12,
+      "TVSTurbo.us@SD": 12,
+      "TVSWomenSports.us@SD": 12,
+      "TVSClassicMovies.us@SD": 8,
+      "TVSMainstreet.us@SD": 7,
+      "TVSNostalgiaMovies.us@SD": 6,
+      "TVSWesternMovie.us@SD": 6,
+      "FoxSports1.us@HD": 4,
+      "TVRuzinov.sk@SD": 2,
+      "1Plus1Ukraina.ua@SD": 1,
+      "FridayInternational.ru@Kazakhstan": 1,
+      "MTV.de@SD": 1,
+      "SolMusica.es@SD": 1
     }
   }
 }
