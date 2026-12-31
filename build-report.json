@@ -1,10 +1,10 @@
 {
-  "generatedAt": 1798738619746,
+  "generatedAt": 1798760936024,
   "adapters": {
     "iptvx": {
       "channels": 343,
       "withData": 335,
-      "xmlMB": 143.1
+      "xmlMB": 143.6
     },
     "mjh": {
       "channels": 787,
@@ -13,24 +13,24 @@
       "withData": 633,
       "failedPaths": [
         {
-          "path": "Flash/epg",
-          "error": "HTTP 404 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Flash/epg.xml)",
-          "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Flash/epg.xml"
-        },
-        {
-          "path": "SkyGo/epg",
-          "error": "downloaded 20984750 bytes, exceeds cap 20971520 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml)",
-          "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml"
-        },
-        {
           "path": "Roku/all",
           "error": "downloaded 20987904 bytes, exceeds cap 20971520 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml)",
           "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml"
         },
         {
+          "path": "Flash/epg",
+          "error": "HTTP 404 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Flash/epg.xml)",
+          "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Flash/epg.xml"
+        },
+        {
           "path": "SamsungTVPlus/us",
           "error": "downloaded 20987904 bytes, exceeds cap 20971520 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/us.xml)",
           "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/us.xml"
+        },
+        {
+          "path": "SkyGo/epg",
+          "error": "downloaded 20987904 bytes, exceeds cap 20971520 (https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml)",
+          "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml"
         }
       ]
     },
@@ -42,7 +42,7 @@
       "channels": 1023,
       "files": 56,
       "regions": 56,
-      "withData": 947,
+      "withData": 964,
       "failedLists": [
         {
           "region": "EG1",
@@ -73,23 +73,23 @@
       "catalogGeneratedAt": "2026-11-12T02:03:21.745Z"
     },
     "iptvorg": {
-      "channels": 1351,
-      "withData": 693,
-      "guideKB": 9072
+      "channels": 1390,
+      "withData": 642,
+      "guideKB": 18636
     },
     "epgpw": {
-      "channels": 388,
+      "channels": 372,
       "files": 20,
-      "withData": 383
+      "withData": 367
     },
     "epgbest": {
       "skipped": "EPG_BEST_URL not set (see README)"
     }
   },
-  "channelsWithData": 2996,
-  "lastGoodChannelsWithData": 2996,
+  "channelsWithData": 2946,
+  "lastGoodChannelsWithData": 2946,
   "gate": {
-    "prevChannelsWithData": 2998,
+    "prevChannelsWithData": 2996,
     "pass": true
   },
   "scan": {
@@ -99,37 +99,15 @@
     "perChannel": {}
   },
   "repair": {
-    "clipped": 295,
-    "dropped": 69,
+    "clipped": 2,
+    "dropped": 98,
     "perChannel": {
-      "TVSPinballNetwork.us@SD": 38,
-      "Gulli.fr@SD": 32,
-      "TVSHiTops.us@SD": 28,
-      "6ter.fr@SD": 27,
-      "TVSCipherNetwork.us@SD": 22,
-      "TVSMainstreet.us@SD": 22,
-      "TVSNostalgia.us@SD": 22,
-      "TVSTavern.us@SD": 20,
-      "TVSBoxing.us@SD": 12,
-      "TVSClassicSports.us@SD": 12,
-      "TVSComedyNetwork.us@SD": 12,
-      "TVSHollywoodHistory.us@SD": 12,
-      "TVSQuizShowNetwork.us@SD": 12,
-      "TVSSelectNetwork.us@SD": 12,
-      "TVSTallyHo.us@SD": 12,
-      "TVSTurbo.us@SD": 12,
-      "TVSWomenSports.us@SD": 12,
-      "TVSNostalgiaMovies.us@SD": 9,
-      "ANT1.gr@SD": 8,
-      "TVSWesternMovie.us@SD": 7,
-      "TVSClassicMovies.us@SD": 5,
-      "TVSDriveInMovie.us@SD": 5,
-      "FoxSports1.us@HD": 4,
-      "CNBCIndonesia.id@SD": 2,
-      "TVRuzinov.sk@SD": 2,
+      "Gulli.fr@SD": 35,
+      "6ter.fr@SD": 22,
+      "90sKidsTV2.us@SD": 21,
+      "69c5100c3d2597380f0f6422": 20,
       "FridayInternational.ru@Kazakhstan": 1,
-      "MTV.de@SD": 1,
-      "SolMusica.es@SD": 1
+      "MTV.de@SD": 1
     }
   }
 }
